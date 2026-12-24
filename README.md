@@ -1,29 +1,21 @@
-**EN**  ·  [简体中文](./README.zh-CN.md)
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark.svg">
-  <img width="100%" src="./assets/light.svg" alt="xy3240 — Agent systems and evaluation">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/orbit-dark.svg">
+  <img alt="A tiny workbench in orbit — xy3240" src="assets/orbit-light.svg" width="100%">
 </picture>
 
-Hey, I’m **xy3240** 👋
+Hey, I'm **xy3240**.
 
-When a coding agent tells me “all tests passed,” my next question is usually “which tests?”
+I fix things that annoy me. I make things nobody asked for.
 
-That’s where a lot of my work starts. I’m curious about how agents find the right code, what they remember between tasks, and how to tell if they actually fixed the bug.
+Some of it ends up here.
 
-## Things I work on
+[Agent notes](https://github.com/2217173240/Coding-Agent-prompt-best-practice) · [Live2D](https://github.com/Misakago/langcore-live2d-studio) · [Little experiments](https://github.com/2217173240?tab=repositories)
 
-**[CSE v2](https://github.com/2217173240/Coding-Agent-prompt-best-practice)** · I built this to give coding agents a better way to tackle refactors. Before touching the code, trace what depends on it and write down what should still work afterwards. Then check.
+<details>
+  <summary>中文 / a little more</summary>
+  <br/>
+  喜欢研究为什么，也喜欢把脑子里稀奇古怪的东西做出来。能解决问题最好，只是好玩也行。
+  有些东西值得认真做，有些东西值得单纯做完。
+</details>
 
-**[LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)** · I help maintain the WebGL2 runtime and desktop app. One of my favorite fixes started with a small question. Why was a desktop pet loading an entire editor just to sit on your screen?
-
-Loading the editor on demand [cut the pet’s initial JavaScript by **43.8%**](https://github.com/Misakago/langcore-live2d-studio/pull/497), from 1,608 to 904 kB before compression. [More of my PRs ↗](https://github.com/Misakago/langcore-live2d-studio/pulls?q=is%3Apr+is%3Amerged+author%3A2217173240)
-
-## A couple of side projects
-
-- [WeChat Article Skill](https://github.com/2217173240/wechat-article-scraping-skill) turns WeChat articles into Markdown, plain text, or JSON. One TypeScript file, zero dependencies.
-- [NSO Duo](https://github.com/2217173240/nso-duo-live2d) lets you switch between two character rigs. One has 111 layers, the other has 103. Yes, that’s 214 layers for one transformation.
-
----
-
-Selected for OpenAI’s [Codex for Open Source](https://openai.com/form/codex-for-oss/) program.
+<sub>Open-source work supported through <a href="https://openai.com/form/codex-for-oss/">OpenAI Codex for Open Source</a>.</sub>
